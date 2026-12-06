@@ -1,0 +1,215 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #2B3644;
+}
+
+/* Provider Listing */
+
+.providers {
+    padding: 80px 0;
+    background: #F3F8F4;
+}
+.section-heading{
+    padding: 1rem 27rem;
+    padding-bottom: 1.5rem;
+    text-align: center;
+}
+
+/* Filters */
+
+.provider-filters {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 35px;
+    flex-wrap: wrap;
+}
+
+.filter-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    padding: 5px 15px;
+    border: 1px solid #E1EAE3;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.filter-box:focus-within {
+    border-color: #1E7A3E;
+}
+
+.filter-box i {
+    color: #1E7A3E;
+}
+
+.filter-box select {
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px 5px;
+    color: #354357;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* Provider Grid */
+
+.provider-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+/* Provider Card */
+
+.provider-card {
+    background: white;
+    padding: 24px;
+    border: 1px solid #E5ECE6;
+    border-radius: 12px;
+    transition: 0.35s ease;
+}
+
+.provider-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(15,42,74,0.09);
+    border-color: #1E7A3E;
+}
+
+.provider-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.provider-avatar {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 23px;
+}
+
+.green-avatar {
+    background: #DFF0E4;
+    color: #1E7A3E;
+}
+
+.blue-avatar {
+    background: #E1ECFA;
+    color: #1D5FA8;
+}
+
+.orange-avatar {
+    background: #FFF0DC;
+    color: #D78B27;
+}
+
+.purple-avatar {
+    background: #EEE7FA;
+    color: #7951B5;
+}
+
+.verified {
+    background: #E0F1E5;
+    color: #1E7A3E;
+    padding: 6px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.verified i {
+    margin-right: 3px;
+}
+
+.provider-card h3 {
+    color: #0F2A4A;
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.provider-service {
+    color: #1E7A3E;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.provider-detail {
+    color: #718078;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.provider-detail i {
+    color: #1E7A3E;
+    margin-right: 6px;
+}
+
+.provider-rating {
+    color: #E6A323;
+    font-size: 13px;
+    font-weight: 700;
+    border-top: 1px solid #EDF1ED;
+    padding-top: 15px;
+}
+
+.provider-rating span {
+    color: #89938D;
+    font-size: 11px;
+    font-weight: 400;
+}
+
+
+/* Provider Responsive */
+
+@media (max-width: 992px) {
+
+    .provider-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .provider-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .provider-filters {
+        flex-direction: column;
+    }
+
+    .filter-box {
+        width: 100%;
+    }
+
+    .filter-box select {
+        width: 100%;
+    }
+
+    .providers {
+        padding: 60px 0;
+    }
+
+}

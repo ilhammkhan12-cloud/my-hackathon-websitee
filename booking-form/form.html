@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Booking Form - Sahulat</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../booking-form/form.css">
+</head>
+<body>
+
+<div class="form-card">
+<!-- TOP BAR -->
+<div class="form-top">
+<a href="index.html">←</a>
+<h2>Booking Form</h2>
+<span>🔔</span>
+</div>
+
+<form>
+<!-- 1. FULL NAME -->
+<div class="field">
+<label>Full Name</label>
+<input type="text" value="Ali Khan" required minlength="3" placeholder="Ali Khan">
+<span class="error-msg">⚠️ Naam zaroori hai, kam se kam 3 letters</span>
+<span class="success-msg">✓ Sahi hai</span>
+</div>
+
+<!-- 2. PHONE NUMBER -->
+<div class="field">
+<label>Phone Number</label>
+<div class="input-icon">
+<span class="icon">📞</span>
+<input type="tel" value="03001234567" required pattern="03[0-9]{9}" placeholder="03001234567">
+</div>
+<span class="error-msg">⚠️ Sahi number likhein - 03 se shuru, 11 digits</span>
+<span class="success-msg">✓ Sahi hai</span>
+</div>
+
+<!-- 3. AREA -->
+<div class="field">
+<label>Area</label>
+<select required>
+<option value="">Area Select Karein</option>
+<option selected>Gulshan</option>
+<option>DHA</option>
+<option>Clifton</option>
+<option>North Nazimabad</option>
+<option>Malir</option>
+</select>
+<span class="error-msg">⚠️ Area select karein</span>
+</div>
+
+<!-- 4. DATE -->
+<div class="field">
+<label>Date</label>
+<div class="input-icon">
+<span class="icon">📅</span>
+<input type="text" value="Thu, 12 Oct 2024" required placeholder="Thu, 12 Oct 2024">
+</div>
+<span class="error-msg">⚠️ Date zaroori hai</span>
+</div>
+
+<!-- 5. TIME SLOT -->
+<div class="field">
+<label>Time Slot</label>
+<select required>
+<option value="">Time Slot Select Karein</option>
+<option selected>10:00 AM – 12:00 PM</option>
+<option>12:00 PM – 02:00 PM</option>
+<option>04:00 PM – 06:00 PM</option>
+<option>06:00 PM – 08:00 PM</option>
+</select>
+<span class="error-msg">⚠️ Time Slot select karein</span>
+</div>
+
+<!-- 6. NOTES -->
+<div class="field">
+<label>Notes</label>
+<textarea rows="2" placeholder="Add details, e.g. leakage in kitchen sink, ground floor">Add details, e.g. leakage in kitchen sink, ground floor</textarea>
+</div>
+
+<button type="submit" class="btn">Confirm Booking &nbsp; → &nbsp; PKR 899</button>
+<p class="note">By confirming, you agree to our Terms & Privacy Policy</p>
+</form>
+</div>
+
+</body>
+</html>
